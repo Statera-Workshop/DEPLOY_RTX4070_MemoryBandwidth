@@ -1,0 +1,39 @@
+{
+  "model": "het_membw",
+  "group": "HET",
+  "stage": "S-run",
+  "metric": "measurement_ok",
+  "value": 1.0,
+  "baseline": null,
+  "criteria": {
+    "metric_min": 1.0
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-17 14:58:55",
+  "extra": {
+    "item": "Memory_Bandwidth_Budgeting",
+    "weights": {
+      "det": "base_fp32",
+      "seg": "seg_fastscnn",
+      "pol": "pol_flow"
+    },
+    "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+    "results": {
+      "d2d_gb_s": 225.7,
+      "h2d_pinned_gb_s": 12.9,
+      "det_bs1_activation_mb": 2202.7,
+      "det_bs4_activation_mb": 2253.1,
+      "seg_bs1_activation_mb": 3142.3,
+      "seg_bs4_activation_mb": 3209.2
+    },
+    "note": "RTX 4070 Laptop harness check, not a target-device (Orin / Thor / Edge PC) result",
+    "peak_vram_gb": 3.2,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": null,
+  "last10_loss": null,
+  "steps": 0,
+  "gpu_h": 0.001,
+  "end": "2026-12-17 14:58:59"
+}
